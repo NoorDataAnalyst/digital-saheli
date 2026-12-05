@@ -14,7 +14,6 @@
 ## Table of Contents
 
 - [About](#-about)
-- [Screenshots](#-screenshots)
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
 - [How It Works](#-how-it-works)
@@ -57,26 +56,6 @@ More women in Pakistan are online every year, but safety knowledge and support h
 | Evidence gaps | Screenshots without dates, no timeline, no way to write a complaint |
 
 > These are common patterns drawn from the app's built-in scenarios, not measured statistics.
-
----
-
-## 📸 Screenshots
-
-| Dashboard | Check Before You Trust |
-|:--|:--|
-| <img src="docs/screenshots/02-dashboard.png" alt="Dashboard" width="100%" /> | <img src="docs/screenshots/03-check-message.png" alt="Message analysis result" width="100%" /> |
-| **URL analysis** | **What Should I Do?** |
-| <img src="docs/screenshots/04-check-url.png" alt="URL analysis" width="100%" /> | <img src="docs/screenshots/05-assistant.png" alt="Assistant guidance" width="100%" /> |
-| **Evidence Assistant** | **Learn Digital Safety** |
-| <img src="docs/screenshots/06-evidence.png" alt="Evidence assistant" width="100%" /> | <img src="docs/screenshots/07-learn.png" alt="Lessons and quizzes" width="100%" /> |
-
-### Urdu (right-to-left) and mobile
-
-| Urdu layout | Mobile home | Mobile check |
-|:--|:--|:--|
-| <img src="docs/screenshots/08-urdu-rtl.png" alt="Urdu right-to-left layout" width="100%" /> | <img src="docs/screenshots/10-mobile-home.png" alt="Mobile home" width="100%" /> | <img src="docs/screenshots/11-mobile-check.png" alt="Mobile check" width="100%" /> |
-
-*Screenshots use fictional sample data built into the app.*
 
 ---
 
