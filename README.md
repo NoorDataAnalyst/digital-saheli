@@ -5,21 +5,13 @@
 
 *Your Safety. Your Privacy. Your Power.*
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20App-5a3260?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-DEPLOYED-LINK.vercel.app)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Privacy](https://img.shields.io/badge/Privacy-local--first-2e7d5b?style=flat-square)
-
 🔗 **Live app:** [https://YOUR-DEPLOYED-LINK.vercel.app](https://YOUR-DEPLOYED-LINK.vercel.app)
 
 <img src="docs/screenshots/01-home.png" alt="Digital Saheli home page" width="100%" />
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
 - [About](#-about)
 - [Screenshots](#-screenshots)
@@ -37,14 +29,14 @@
 
 ---
 
-## 💡 About
+## About
 
 *Saheli* means "a female friend". Digital Saheli is a web app that helps women in Pakistan to:
 
-- 🔍 **Recognise** online scams, blackmail and harassment
-- 🧭 **Get calm, step-by-step guidance** after an incident
-- 🗂️ **Organise evidence** and draft a complaint
-- 📚 **Learn** how to protect their accounts
+-  **Recognise** online scams, blackmail and harassment
+-  **Get calm, step-by-step guidance** after an incident
+-  **Organise evidence** and draft a complaint
+-  **Learn** how to protect their accounts
 
 It runs in any phone or desktop browser, needs **no installation and no sign-up**, and supports **English and Urdu** with right-to-left layout. The built-in rules work entirely on their own. An optional AI second opinion can be switched on by the user.
 
@@ -88,17 +80,17 @@ More women in Pakistan are online every year, but safety knowledge and support h
 
 ---
 
-## ✨ Features
+##  Features
 
 | Module | Moment it serves | What you get |
 |---|---|---|
-| 🔍 **Check Before You Trust** | Doubt | Risk level and the exact warning signs found |
-| 🧭 **What Should I Do?** | Crisis | Calm, numbered steps and support links |
-| 🗂️ **Evidence Assistant** | Proof | Record, timeline and an editable complaint draft |
-| 📚 **Learn Digital Safety** | Prevention | Short lessons, quizzes and progress tracking |
+|  **Check Before You Trust** | Doubt | Risk level and the exact warning signs found |
+|  **What Should I Do?** | Crisis | Calm, numbered steps and support links |
+|  **Evidence Assistant** | Proof | Record, timeline and an editable complaint draft |
+|  **Learn Digital Safety** | Prevention | Short lessons, quizzes and progress tracking |
 
 <details>
-<summary><b>🔍 Check Before You Trust: details</b></summary>
+<summary><b> Check Before You Trust: details</b></summary>
 
 - Four input tabs: **Message**, **URL**, **Job offer**, **Social media**, each with fictional samples to try.
 - **Text analysis:** nine weighted rules (English and Urdu) detect OTP or code requests, password/PIN requests, urgency, advance-fee demands, blackmail language, shortened links, unusual web addresses, unrealistic promises, requests for personal data (CNIC, account, card) and fake "official" claims.
@@ -109,7 +101,7 @@ More women in Pakistan are online every year, but safety knowledge and support h
 </details>
 
 <details>
-<summary><b>🧭 What Should I Do?: details</b></summary>
+<summary><b> What Should I Do?: details</b></summary>
 
 - Seven situations: threats, blackmail, fake profile, hacked account, suspicious link, fraudulent job offer, or "I need help but don't know where to start".
 - Free text in English or Urdu is matched to the closest situation.
@@ -119,7 +111,7 @@ More women in Pakistan are online every year, but safety knowledge and support h
 </details>
 
 <details>
-<summary><b>🗂️ Evidence Assistant: details</b></summary>
+<summary><b> Evidence Assistant: details</b></summary>
 
 - Incident record (category, platform, date, description), saved only after a **consent tick-box**.
 - Evidence checklist and a **date-sorted timeline**.
@@ -129,7 +121,7 @@ More women in Pakistan are online every year, but safety knowledge and support h
 </details>
 
 <details>
-<summary><b>📚 Learn Digital Safety: details</b></summary>
+<summary><b> Learn Digital Safety: details</b></summary>
 
 - Six short bilingual lessons: phishing, WhatsApp protection, safe job searching, password security, two-factor authentication and fake profiles.
 - Each lesson has Do / Don't tips and a scenario quiz with instant feedback. Progress appears on the Dashboard.
@@ -140,7 +132,7 @@ More women in Pakistan are online every year, but safety knowledge and support h
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -155,7 +147,7 @@ More women in Pakistan are online every year, but safety knowledge and support h
 
 ---
 
-## 🔄 How It Works
+##  How It Works
 
 The built-in rules **always** run in the browser. The Vercel function and an AI model are called **only** when the user ticks the optional AI checkbox in *Check* or *Assistant*.
 
@@ -163,7 +155,7 @@ The built-in rules **always** run in the browser. The Vercel function and an AI 
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 digital-saheli/
@@ -185,7 +177,7 @@ digital-saheli/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Run locally (no AI, nothing to install)
 
@@ -213,7 +205,7 @@ vercel dev
 
 ---
 
-## ☁️ Deployment (Vercel)
+##  Deployment (Vercel)
 
 1. **Get an API key** (optional): Gemini at [aistudio.google.com](https://aistudio.google.com) or Grok at [console.x.ai](https://console.x.ai). Check current free limits and data-use terms first.
 2. **Create free accounts** on [GitHub](https://github.com) and [Vercel](https://vercel.com).
@@ -223,11 +215,11 @@ vercel dev
 
 `index.html` and `api/ai.js` must be on the **same host** so the app can reach `/api/ai`.
 
-> 🔐 Never paste an API key into `index.html` or share it in chat. If a key leaks, delete it in the provider's console and create a new one.
+> Never paste an API key into `index.html` or share it in chat. If a key leaks, delete it in the provider's console and create a new one.
 
 ---
 
-## 🔑 Environment Variables
+##  Environment Variables
 
 Copy `_.env.example` to `.env.local` (local) or add these in the Vercel dashboard (production).
 
@@ -243,7 +235,7 @@ Model names change often, so verify them in the provider's documentation. If the
 
 ---
 
-## 🤖 AI Integration and Safety Design
+##  AI Integration and Safety Design
 
 The AI is **optional and off by default**. The serverless function protects users in several ways:
 
@@ -269,7 +261,7 @@ The AI is **optional and off by default**. The serverless function protects user
 
 ---
 
-## 🔒 Privacy and Limitations
+##  Privacy and Limitations
 
 - **Local-first:** records are stored only in the user's browser (`localStorage`), **unencrypted**, with consent and a delete-all control. On a shared device, others with access to that browser could see them.
 - **Opt-in AI:** only text typed in *Check* and *Assistant* is sent, and only if the checkbox is ticked. Evidence records are **never** sent.
@@ -279,11 +271,11 @@ The AI is **optional and off by default**. The serverless function protects user
 - **Basic rate limiting:** per-instance and in-memory.
 - **Resources:** verify [Digital Rights Foundation](https://digitalrightsfoundation.pk), [NCCIA](https://www.nccia.gov.pk) and [UNDP Pakistan](https://www.undp.org/pakistan) before use.
 
-> 🚨 **In immediate physical danger,** move to a safe place and contact trusted local emergency help first. Digital Saheli is not an emergency service.
+>  **In immediate physical danger,** move to a safe place and contact trusted local emergency help first. Digital Saheli is not an emergency service.
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [ ] Optional end-to-end encrypted evidence storage and multiple cases
 - [ ] Verified, regularly updated directory of helplines and reporting channels
@@ -294,7 +286,7 @@ The AI is **optional and off by default**. The serverless function protects user
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome, especially from people with digital-safety, legal-aid and translation expertise.
 
@@ -305,7 +297,3 @@ Contributions are welcome, especially from people with digital-safety, legal-aid
 Please keep English and Urdu strings in sync when editing content.
 
 ---
-
-## 🙏 Acknowledgements
-
-Built with AI-assisted development using Claude (Anthropic) and hosted on Vercel. Typography by Plus Jakarta Sans and Noto Nastaliq Urdu via Google Fonts.
